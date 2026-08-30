@@ -9,4 +9,6 @@ source "$HOME/.cargo/env"
 
 cargo install eza fnm
 
-exec fish
+chsh -s "$(command -v fish)"
+
+echo "Install complete. Relog to launch the fish shell."
