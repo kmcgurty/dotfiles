@@ -9,4 +9,6 @@ cd ~/dotfiles && stow configs
 
 ```
 git pull
+stow configs
+source ~/.config/fish/config.fish
 ```
