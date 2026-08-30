@@ -19,11 +19,6 @@ function fish_user_key_bindings
         echo terminator: Use ctrl+alt+right to split vertically.
         commandline -f repaint
     '
-
-    
 end
 
-
-fish_add_path ~/.deno/bin
 fish_add_path ~/.cargo/bin
-
