@@ -1,0 +1,6 @@
+To use layouts, set the respective workspace directory.
+
+```
+mkdir ~/.local/share/terminator
+ln -s ~/path/to/workspace ~/.local/share/terminator/workspace
+```
