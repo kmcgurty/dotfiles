@@ -21,4 +21,11 @@ function fish_user_key_bindings
     '
 end
 
+function cleanup_xclip --on-event fish_exit
+    # Kill xclip so exit actually exits the ssh connection
+    if set -q SSH_CONNECTION
+        pkill -s 0 -x xclip
+    end
+end
+
 fish_add_path ~/.cargo/bin
