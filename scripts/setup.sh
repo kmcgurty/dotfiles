@@ -1,7 +1,7 @@
 #!/bin/bash
 
 sudo apt update
-sudo apt install -y fish curl
+sudo apt install -y build-essential curl fish
 
 # Rust/Cargo setup
 curl https://sh.rustup.rs -sSf | sh
